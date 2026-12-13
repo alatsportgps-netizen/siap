@@ -1,0 +1,2218 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <!-- =========================================
+         META & SEO
+    ========================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>CloudVPS - Rekomendasi VPS Hostinger Indonesia</title>
+
+    <meta name="description"
+        content="Temukan VPS Hostinger untuk website, Docker, n8n, AI Agent, aplikasi bisnis dan kebutuhan server Linux Anda.">
+
+    <meta name="theme-color" content="#090D1A">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        /* =========================================
+           01. ROOT VARIABLES
+        ========================================== */
+
+        :root {
+            --bg: #090D1A;
+            --card: #111728;
+            --card-hover: #171F35;
+            --primary: #8B5CF6;
+            --primary-dark: #7138E8;
+            --secondary: #38BDF8;
+            --text: #F8FAFC;
+            --muted: #94A3B8;
+            --border: #252E43;
+            --success: #34D399;
+            --radius: 20px;
+        }
+
+
+        /* =========================================
+           02. GLOBAL STYLE
+        ========================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        h1,
+        h2,
+        h3,
+        p {
+            margin-top: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            padding: 0 24px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 48px;
+        }
+
+        .section-header h2 {
+            font-size: clamp(28px, 4vw, 44px);
+            line-height: 1.2;
+            letter-spacing: -1.5px;
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            color: var(--muted);
+        }
+
+        .gradient-text {
+            background: linear-gradient(
+                90deg,
+                #A78BFA,
+                #38BDF8
+            );
+
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+
+        /* =========================================
+           03. NAVIGATION
+        ========================================== */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(9, 13, 26, 0.95);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-inner {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .nav-menu a:hover {
+            color: white;
+        }
+
+
+        /* =========================================
+           04. BUTTONS
+        ========================================== */
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 25px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.25s ease;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            border: 1px solid var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 35px rgba(139, 92, 246, 0.3);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            background: transparent;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--primary);
+            background: var(--card);
+        }
+
+        .btn-full {
+            width: 100%;
+        }
+
+        .btn:focus-visible,
+        summary:focus-visible,
+        .promo-banner a:focus-visible {
+            outline: 3px solid var(--secondary);
+            outline-offset: 4px;
+        }
+
+
+        /* =========================================
+           05. RESPONSIVE PROMOTION BANNER
+        ========================================== */
+
+        .promo-banner {
+            width: 100%;
+            padding: 20px 0 0;
+        }
+
+        .promo-banner a {
+            display: block;
+            width: 100%;
+            overflow: hidden;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            transition: 0.3s ease;
+        }
+
+        .promo-banner img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+        }
+
+        .promo-banner a:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 25px rgba(139, 92, 246, 0.2);
+        }
+
+
+        /* =========================================
+           06. HERO SECTION
+        ========================================== */
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 35px 0 70px;
+
+            background:
+                radial-gradient(
+                    ellipse at 80% 20%,
+                    rgba(139, 92, 246, 0.17),
+                    transparent 50%
+                ),
+                radial-gradient(
+                    ellipse at 10% 80%,
+                    rgba(56, 189, 248, 0.08),
+                    transparent 50%
+                );
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 15px;
+            background: rgba(139, 92, 246, 0.12);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 100px;
+            color: #C4B5FD;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5.5vw, 68px);
+            line-height: 1.1;
+            letter-spacing: -2.5px;
+            margin-bottom: 25px;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            font-size: 17px;
+            max-width: 570px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .hero-note {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 18px;
+        }
+
+
+        /* =========================================
+           07. SERVER DASHBOARD VISUAL
+        ========================================== */
+
+        .server-panel {
+            background: linear-gradient(
+                145deg,
+                #171D32,
+                #101525
+            );
+
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 28px;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+        }
+
+        .panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 24px;
+            gap: 10px;
+        }
+
+        .panel-title {
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .status {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--success);
+            font-size: 12px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--success);
+            box-shadow: 0 0 15px var(--success);
+        }
+
+        .metric-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .metric {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 14px;
+        }
+
+        .metric-label {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .metric-value {
+            font-size: 27px;
+            font-weight: 800;
+            margin-top: 5px;
+        }
+
+        .metric-value small {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .progress {
+            background: var(--border);
+            height: 6px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 12px;
+        }
+
+        .progress span {
+            display: block;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                var(--primary),
+                var(--secondary)
+            );
+
+            border-radius: 10px;
+        }
+
+        .terminal {
+            margin-top: 20px;
+            padding: 18px;
+            background: #070A12;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            font-family: monospace;
+            font-size: 12px;
+            color: var(--success);
+            overflow-wrap: anywhere;
+        }
+
+        .panel-caption {
+            font-size: 11px;
+            color: var(--muted);
+            text-align: center;
+            margin: 15px 0 0;
+        }
+
+
+        /* =========================================
+           08. TECHNOLOGY STRIP
+        ========================================== */
+
+        .tech-strip {
+            padding: 30px 0;
+            background: #0D1220;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .tech-list {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .tech-list span {
+            color: var(--muted);
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+
+        /* =========================================
+           09. FEATURE CARDS
+        ========================================== */
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .feature-card {
+            padding: 30px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            transition: 0.25s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--primary);
+            background: var(--card-hover);
+            transform: translateY(-4px);
+        }
+
+        .feature-icon {
+            width: 52px;
+            height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(139, 92, 246, 0.12);
+            color: #C4B5FD;
+            border-radius: 14px;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 22px;
+        }
+
+        .feature-card h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+
+        /* =========================================
+           10. VPS RECOMMENDATION
+        ========================================== */
+
+        .recommendation {
+            background: #0D1220;
+        }
+
+        .plan-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .plan {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 30px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+        }
+
+        .plan.popular {
+            border: 2px solid var(--primary);
+            box-shadow: 0 0 40px rgba(139, 92, 246, 0.1);
+        }
+
+        .popular-tag {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 5px 18px;
+            border-radius: 30px;
+            background: var(--primary);
+            color: white;
+            font-size: 11px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .plan h3 {
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .plan-description {
+            color: var(--muted);
+            font-size: 14px;
+            min-height: 50px;
+        }
+
+        .plan-price {
+            font-size: 26px;
+            font-weight: 800;
+            margin: 15px 0;
+        }
+
+        .plan-price small {
+            display: block;
+            font-size: 12px;
+            font-weight: 400;
+            color: var(--muted);
+        }
+
+        .plan ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 28px;
+            flex: 1;
+        }
+
+        .plan li {
+            font-size: 14px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .plan li::before {
+            content: "✓";
+            color: var(--success);
+            font-weight: 800;
+            margin-right: 10px;
+        }
+
+        .pricing-note {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 25px;
+        }
+
+
+        /* =========================================
+           11. USE CASE
+        ========================================== */
+
+        .usecase-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .usecase {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 30px;
+            border-radius: var(--radius);
+        }
+
+        .usecase-label {
+            display: inline-block;
+            padding: 5px 12px;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--secondary);
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        .usecase h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .usecase p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .usecase a {
+            color: #C4B5FD;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+
+        /* =========================================
+           12. GETTING STARTED
+        ========================================== */
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .step {
+            text-align: center;
+            padding: 25px;
+        }
+
+        .step-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: var(--primary);
+            font-size: 23px;
+            font-weight: 800;
+        }
+
+        .step h3 {
+            font-size: 20px;
+        }
+
+        .step p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+
+        /* =========================================
+           13. FAQ
+        ========================================== */
+
+        .faq {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .faq details {
+            padding: 20px 24px;
+            margin-bottom: 12px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        .faq details[open] {
+            border-color: var(--primary);
+        }
+
+        .faq summary {
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .faq details p {
+            color: var(--muted);
+            font-size: 14px;
+            margin: 15px 0 0;
+        }
+
+
+        /* =========================================
+           14. FINAL CTA
+        ========================================== */
+
+        .final-cta {
+            text-align: center;
+            padding: 65px 30px;
+            border: 1px solid rgba(139, 92, 246, 0.4);
+            border-radius: 28px;
+
+            background: linear-gradient(
+                135deg,
+                #201342,
+                #101C35
+            );
+        }
+
+        .final-cta h2 {
+            font-size: clamp(30px, 5vw, 48px);
+            line-height: 1.2;
+            letter-spacing: -1.5px;
+            margin-bottom: 18px;
+        }
+
+        .final-cta p {
+            max-width: 600px;
+            color: #B8BBD0;
+            margin: 0 auto 28px;
+        }
+
+
+        /* =========================================
+           15. FOOTER
+        ========================================== */
+
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .footer-inner {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .footer-logo {
+            font-size: 23px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 18px;
+        }
+
+        .footer-logo span {
+            color: var(--primary);
+        }
+
+        .disclosure {
+            font-size: 12px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+
+        /* =========================================
+           16. MOBILE FLOATING CTA
+        ========================================== */
+
+        .mobile-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 16px;
+
+            padding-bottom: calc(
+                12px + env(safe-area-inset-bottom, 0px)
+            );
+
+            background: rgba(9, 13, 26, 0.95);
+            border-top: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+            z-index: 999;
+        }
+
+
+        /* =========================================
+           17. TABLET RESPONSIVE
+        ========================================== */
+
+        @media (max-width: 900px) {
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .plan-grid {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+                margin: auto;
+                gap: 30px;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+        }
+
+
+        /* =========================================
+           18. MOBILE RESPONSIVE
+        ========================================== */
+
+        @media (max-width: 600px) {
+
+            section {
+                padding: 60px 0;
+            }
+
+            .container {
+                padding: 0 18px;
+            }
+
+            .nav-inner {
+                min-height: 65px;
+                gap: 10px;
+            }
+
+            .logo {
+                font-size: 19px;
+            }
+
+            .navbar .btn {
+                padding: 10px 14px;
+                font-size: 12px;
+                white-space: nowrap;
+            }
+
+            .promo-banner {
+                padding: 12px 0 0;
+            }
+
+            .promo-banner a,
+            .promo-banner img {
+                border-radius: 10px;
+            }
+
+            .hero {
+                padding: 25px 0 45px;
+            }
+
+            .hero h1 {
+                font-size: clamp(32px, 9vw, 42px);
+                letter-spacing: -1.5px;
+            }
+
+            .badge {
+                font-size: 10px;
+                margin-bottom: 20px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .feature-grid,
+            .usecase-grid,
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tech-list {
+                gap: 20px;
+            }
+
+            .tech-list span {
+                font-size: 15px;
+            }
+
+            .server-panel {
+                padding: 18px;
+            }
+
+            .metric {
+                padding: 14px;
+            }
+
+            .metric-value {
+                font-size: 23px;
+            }
+
+            .mobile-cta {
+                display: block;
+            }
+
+            footer {
+                padding-bottom: calc(
+                    110px + env(safe-area-inset-bottom, 0px)
+                );
+            }
+
+        }
+
+
+        /* =========================================
+           19. REDUCED MOTION
+        ========================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- =========================================
+         01. NAVIGATION
+    ========================================== -->
+
+    <nav class="navbar">
+
+        <div class="container nav-inner">
+
+            <a href="#" class="logo">
+
+                Cloud<span>VPS</span>.id
+
+            </a>
+
+            <div class="nav-menu">
+
+                <a href="#keunggulan">Keunggulan</a>
+
+                <a href="#paket">Paket VPS</a>
+
+                <a href="#solusi">Solusi</a>
+
+                <a href="#faq">FAQ</a>
+
+            </div>
+
+            <a
+                class="btn btn-primary referral-link"
+                href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                Cek Penawaran ↗
+
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =========================================
+         02. BANNER PROMOSI UTAMA
+
+         GANTI URL GAMBAR PADA BAGIAN SRC
+         Support JPG, PNG, WEBP dan GIF
+    ========================================== -->
+
+    <div class="promo-banner">
+
+        <div class="container">
+
+            <a
+                class="referral-link"
+                href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9"
+                target="_blank"
+                rel="sponsored noopener noreferrer">
+
+                <img
+                    src="https://nanathau.fit/banner-nusanode.jpg"
+                    alt="Penawaran VPS Hostinger"
+                    width="1200"
+                    height="400"
+                    loading="eager">
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         03. HERO SECTION
+    ========================================== -->
+
+    <header class="hero">
+
+        <div class="container hero-grid">
+
+            <div class="hero-content">
+
+                <div class="badge">
+
+                    CLOUD INFRASTRUCTURE & VPS
+
+                </div>
+
+                <h1>
+
+                    Bangun Proyek Digital Anda dengan
+
+                    <span class="gradient-text">
+
+                        VPS Hostinger.
+
+                    </span>
+
+                </h1>
+
+                <p class="hero-description">
+
+                    Jalankan website, aplikasi bisnis, Docker,
+                    n8n automation, AI Agent, dan berbagai
+                    kebutuhan server dalam satu infrastruktur
+                    yang dapat Anda kelola sendiri.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a
+                        class="btn btn-primary referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Daftrkan Sekarang ↗
+
+                    </a>
+
+                    <a
+                        class="btn btn-outline"
+                        href="#paket">
+
+                        Msk Sekarang
+
+                    </a>
+
+                </div>
+
+                <p class="hero-note">
+
+                    Link referral • Kami dapat menerima komisi
+                    dari pembelian yang memenuhi ketentuan.
+
+                </p>
+
+            </div>
+
+
+            <!-- SERVER DASHBOARD -->
+
+            <div class="server-panel">
+
+                <div class="panel-header">
+
+                    <div class="panel-title">
+
+                        Cloud Server Dashboard
+
+                    </div>
+
+                    <div class="status">
+
+                        <span class="status-dot"></span>
+
+                        Demo Online
+
+                    </div>
+
+                </div>
+
+                <div class="metric-grid">
+
+                    <!-- CPU -->
+
+                    <div class="metric">
+
+                        <div class="metric-label">
+
+                            CPU Usage
+
+                        </div>
+
+                        <div class="metric-value">
+
+                            24%
+
+                        </div>
+
+                        <div class="progress">
+
+                            <span style="width: 24%;"></span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MEMORY -->
+
+                    <div class="metric">
+
+                        <div class="metric-label">
+
+                            Memory Usage
+
+                        </div>
+
+                        <div class="metric-value">
+
+                            38%
+
+                        </div>
+
+                        <div class="progress">
+
+                            <span style="width: 38%;"></span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STORAGE -->
+
+                    <div class="metric">
+
+                        <div class="metric-label">
+
+                            Storage Type
+
+                        </div>
+
+                        <div class="metric-value">
+
+                            NVMe
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- VIRTUALIZATION -->
+
+                    <div class="metric">
+
+                        <div class="metric-label">
+
+                            Virtualization
+
+                        </div>
+
+                        <div class="metric-value">
+
+                            KVM
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TERMINAL -->
+
+                <div class="terminal">
+
+                    $ server status<br>
+
+                    > Linux environment ready<br>
+
+                    > Docker container running<br>
+
+                    > Application deployed<br>
+
+                    > System operational_
+
+                </div>
+
+                <p class="panel-caption">
+
+                    Ilustrasi dashboard, bukan monitoring server aktual.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         04. TECHNOLOGY STRIP
+    ========================================== -->
+
+    <div class="tech-strip">
+
+        <div class="container tech-list">
+
+            <span>Ubuntu</span>
+
+            <span>Docker</span>
+
+            <span>n8n</span>
+
+            <span>WordPress</span>
+
+            <span>Node.js</span>
+
+            <span>Laravel</span>
+
+            <span>Python</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         05. KEUNGGULAN VPS
+    ========================================== -->
+
+    <section id="keunggulan">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <h2>
+
+                    Infrastruktur untuk
+
+                    <span class="gradient-text">
+
+                        Proyek Digital Anda
+
+                    </span>
+
+                </h2>
+
+                <p>
+
+                    Kelola aplikasi dan server dengan fleksibilitas
+                    yang lebih luas dibandingkan shared hosting.
+
+                </p>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">01</div>
+
+                    <h3>NVMe Storage</h3>
+
+                    <p>
+
+                        Penyimpanan modern untuk mendukung
+                        kebutuhan aplikasi dan database.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">02</div>
+
+                    <h3>Full Root Access</h3>
+
+                    <p>
+
+                        Instal software dan konfigurasi server
+                        sesuai kebutuhan proyek Anda.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">03</div>
+
+                    <h3>KVM Virtualization</h3>
+
+                    <p>
+
+                        Lingkungan virtual dengan alokasi resource
+                        sesuai paket VPS pilihan Anda.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">04</div>
+
+                    <h3>Linux Environment</h3>
+
+                    <p>
+
+                        Gunakan sistem operasi Linux untuk
+                        menjalankan berbagai aplikasi server.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">05</div>
+
+                    <h3>Scalable Resources</h3>
+
+                    <p>
+
+                        Pilih kapasitas CPU, RAM, dan storage
+                        sesuai perkembangan kebutuhan bisnis.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">06</div>
+
+                    <h3>Developer Friendly</h3>
+
+                    <p>
+
+                        Cocok untuk Docker, Node.js, Python,
+                        Laravel, database, dan berbagai API.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         06. REKOMENDASI PAKET VPS
+    ========================================== -->
+
+    <section class="recommendation" id="paket">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <h2>
+
+                    Pilih VPS Sesuai
+
+                    <span class="gradient-text">
+
+                        Kebutuhan Anda
+
+                    </span>
+
+                </h2>
+
+                <p>
+
+                    Mulai dari proyek kecil hingga
+                    infrastruktur aplikasi bisnis.
+
+                </p>
+
+            </div>
+
+            <div class="plan-grid">
+
+                <!-- STARTER -->
+
+                <div class="plan">
+
+                    <h3>Starter</h3>
+
+                    <p class="plan-description">
+
+                        Untuk pemula dan proyek digital ringan.
+
+                    </p>
+
+                    <div class="plan-price">
+
+                        KVM 1
+
+                        <small>
+
+                            Rekomendasi paket awal
+
+                        </small>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Website personal</li>
+
+                        <li>Landing page</li>
+
+                        <li>Telegram Bot</li>
+
+                        <li>Development server</li>
+
+                        <li>Automation ringan</li>
+
+                    </ul>
+
+                    <a
+                        class="btn btn-outline btn-full referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Cek Harga Terbaru ↗
+
+                    </a>
+
+                </div>
+
+
+                <!-- PROFESSIONAL -->
+
+                <div class="plan popular">
+
+                    <div class="popular-tag">
+
+                        REKOMENDASI DEVELOPER
+
+                    </div>
+
+                    <h3>Professional</h3>
+
+                    <p class="plan-description">
+
+                        Untuk automation dan aplikasi bisnis.
+
+                    </p>
+
+                    <div class="plan-price">
+
+                        KVM 2 / KVM 4
+
+                        <small>
+
+                            Rekomendasi resource menengah
+
+                        </small>
+
+                    </div>
+
+                    <ul>
+
+                        <li>n8n Automation</li>
+
+                        <li>AI Agent berbasis API</li>
+
+                        <li>Docker Container</li>
+
+                        <li>Website bisnis</li>
+
+                        <li>Backend & Database</li>
+
+                    </ul>
+
+                    <a
+                        class="btn btn-primary btn-full referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Cek Harga Terbaru ↗
+
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="plan">
+
+                    <h3>Business</h3>
+
+                    <p class="plan-description">
+
+                        Untuk aplikasi dengan kebutuhan
+                        resource lebih besar.
+
+                    </p>
+
+                    <div class="plan-price">
+
+                        KVM 8
+
+                        <small>
+
+                            Rekomendasi resource lebih tinggi
+
+                        </small>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Multiple aplikasi</li>
+
+                        <li>Database bisnis</li>
+
+                        <li>API Production</li>
+
+                        <li>Multiple Docker Container</li>
+
+                        <li>Automation skala lebih besar</li>
+
+                    </ul>
+
+                    <a
+                        class="btn btn-outline btn-full referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Cek Harga Terbaru ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <p class="pricing-note">
+
+                Rekomendasi bersifat umum. Harga, spesifikasi,
+                ketersediaan paket, dan promosi mengikuti
+                informasi terbaru pada situs resmi Hostinger.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         07. SOLUSI PENGGUNAAN VPS
+    ========================================== -->
+
+    <section id="solusi">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <h2>
+
+                    Satu VPS,
+
+                    <span class="gradient-text">
+
+                        Banyak Kemungkinan
+
+                    </span>
+
+                </h2>
+
+                <p>
+
+                    Temukan berbagai kebutuhan yang dapat
+                    dijalankan menggunakan VPS.
+
+                </p>
+
+            </div>
+
+            <div class="usecase-grid">
+
+                <!-- N8N -->
+
+                <div class="usecase">
+
+                    <span class="usecase-label">
+
+                        AUTOMATION
+
+                    </span>
+
+                    <h3>n8n Self-Hosted</h3>
+
+                    <p>
+
+                        Bangun workflow automation, integrasi API,
+                        Telegram Bot, dan otomatisasi operasional
+                        bisnis menggunakan n8n di server sendiri.
+
+                    </p>
+
+                    <a
+                        class="referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Mulai Setup VPS →
+
+                    </a>
+
+                </div>
+
+
+                <!-- AI AGENT -->
+
+                <div class="usecase">
+
+                    <span class="usecase-label">
+
+                        ARTIFICIAL INTELLIGENCE
+
+                    </span>
+
+                    <h3>AI Agent Infrastructure</h3>
+
+                    <p>
+
+                        Jalankan AI Agent, MCP server,
+                        AI chatbot, dan integrasi layanan
+                        model AI melalui API.
+
+                    </p>
+
+                    <a
+                        class="referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Mulai Setup VPS →
+
+                    </a>
+
+                </div>
+
+
+                <!-- WEBSITE -->
+
+                <div class="usecase">
+
+                    <span class="usecase-label">
+
+                        WEB DEVELOPMENT
+
+                    </span>
+
+                    <h3>Website & Aplikasi Bisnis</h3>
+
+                    <p>
+
+                        Deploy WordPress, Laravel, Next.js,
+                        Node.js, dan aplikasi custom
+                        sesuai kebutuhan bisnis Anda.
+
+                    </p>
+
+                    <a
+                        class="referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Mulai Setup VPS →
+
+                    </a>
+
+                </div>
+
+
+                <!-- DOCKER -->
+
+                <div class="usecase">
+
+                    <span class="usecase-label">
+
+                        CONTAINER
+
+                    </span>
+
+                    <h3>Docker & Database Server</h3>
+
+                    <p>
+
+                        Kelola berbagai container,
+                        PostgreSQL, MySQL, Redis,
+                        dan aplikasi backend dalam VPS Anda.
+
+                    </p>
+
+                    <a
+                        class="referral-link"
+                        href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                        Mulai Setup VPS →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         08. CARA MEMULAI
+    ========================================== -->
+
+    <section class="recommendation">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <h2>
+
+                    Mulai dalam 3 Langkah
+
+                </h2>
+
+                <p>
+
+                    Siapkan infrastruktur digital
+                    sesuai kebutuhan Anda.
+
+                </p>
+
+            </div>
+
+            <div class="steps-grid">
+
+                <div class="step">
+
+                    <div class="step-number">1</div>
+
+                    <h3>Pilih Paket VPS</h3>
+
+                    <p>
+
+                        Kunjungi Hostinger dan pilih paket
+                        sesuai kebutuhan resource Anda.
+
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <div class="step-number">2</div>
+
+                    <h3>Konfigurasi Server</h3>
+
+                    <p>
+
+                        Pilih sistem operasi dan lakukan
+                        konfigurasi keamanan server.
+
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <div class="step-number">3</div>
+
+                    <h3>Deploy Aplikasi</h3>
+
+                    <p>
+
+                        Instal aplikasi dan mulai
+                        menjalankan proyek digital Anda.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         09. FAQ
+    ========================================== -->
+
+    <section id="faq">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <h2>
+
+                    Pertanyaan yang Sering Diajukan
+
+                </h2>
+
+            </div>
+
+            <div class="faq">
+
+                <details>
+
+                    <summary>
+
+                        Apa itu VPS?
+
+                    </summary>
+
+                    <p>
+
+                        VPS adalah Virtual Private Server,
+                        yaitu server virtual dengan resource
+                        dan lingkungan sistem operasi tersendiri.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+
+                        Apakah VPS bisa digunakan untuk n8n?
+
+                    </summary>
+
+                    <p>
+
+                        Bisa. Anda dapat menjalankan n8n
+                        menggunakan Docker atau metode instalasi
+                        lain yang didukung.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+
+                        Apakah VPS cocok untuk AI Agent?
+
+                    </summary>
+
+                    <p>
+
+                        VPS dapat digunakan untuk menjalankan
+                        AI Agent berbasis API, chatbot, workflow,
+                        dan MCP server. Model AI lokal berukuran
+                        besar mungkin memerlukan GPU dan resource
+                        tambahan.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+
+                        Apakah VPS cocok untuk pemula?
+
+                    </summary>
+
+                    <p>
+
+                        Bisa, tetapi VPS memerlukan pengetahuan
+                        dasar Linux, konfigurasi jaringan,
+                        keamanan, dan pengelolaan server.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+
+                        Berapa harga VPS Hostinger?
+
+                    </summary>
+
+                    <p>
+
+                        Harga dapat berbeda berdasarkan paket,
+                        periode pembayaran, lokasi, dan promosi.
+                        Silakan cek harga terbaru melalui
+                        situs resmi Hostinger.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+
+                        Apakah website ini resmi milik Hostinger?
+
+                    </summary>
+
+                    <p>
+
+                        Tidak. Website ini merupakan halaman
+                        rekomendasi independen yang menggunakan
+                        link referral Hostinger.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+
+                        Bagaimana cara membeli VPS?
+
+                    </summary>
+
+                    <p>
+
+                        Klik tombol pembelian pada halaman ini.
+                        Anda akan diarahkan ke situs resmi
+                        Hostinger untuk memilih paket dan
+                        menyelesaikan pembayaran.
+
+                    </p>
+
+                </details>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         10. FINAL CALL TO ACTION
+    ========================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="final-cta">
+
+                <h2>
+
+                    Siap Membangun
+
+                    <span class="gradient-text">
+
+                        Server Anda Sendiri?
+
+                    </span>
+
+                </h2>
+
+                <p>
+
+                    Mulai dari website sederhana hingga
+                    AI Automation. Temukan paket VPS
+                    yang sesuai dengan kebutuhan Anda.
+
+                </p>
+
+                <a
+                    class="btn btn-primary referral-link"
+                    href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+                    Lihat Penawaran Hostinger ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         11. FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="container footer-inner">
+
+            <div class="footer-logo">
+
+                Cloud<span>VPS</span>.id
+
+            </div>
+
+            <p class="disclosure">
+
+                Pengungkapan referral: Website ini merupakan
+                halaman rekomendasi independen dan bukan
+                website resmi Hostinger. Kami dapat menerima
+                komisi apabila Anda melakukan pembelian yang
+                memenuhi ketentuan melalui link referral kami.
+                Harga dan ketentuan layanan mengikuti informasi
+                resmi dari Hostinger.
+
+            </p>
+
+            <p>
+
+                © 2026 CloudVPS.id. All rights reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         12. FLOATING MOBILE CTA
+    ========================================== -->
+
+    <div class="mobile-cta">
+
+        <a
+            class="btn btn-primary btn-full referral-link"
+            href="https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9">
+
+            Cek Penawaran VPS Hostinger ↗
+
+        </a>
+
+    </div>
+
+
+    <!-- =========================================
+         13. JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+        /* =========================================
+           LINK REFERRAL UTAMA
+        ========================================== */
+
+        const REFERRAL_URL =
+            'https://www.hostinger.com?REFERRALCODE=MXURUMAHTAN9';
+
+
+        /* =========================================
+           KONFIGURASI SEMUA LINK REFERRAL
+        ========================================== */
+
+        document.querySelectorAll('.referral-link')
+            .forEach(function (link) {
+
+                link.href = REFERRAL_URL;
+
+                link.target = '_blank';
+
+                link.rel = 'sponsored noopener noreferrer';
+
+            });
+
+
+        /* =========================================
+           AFFILIATE CLICK TRACKING
+
+           Siap digunakan dengan Google Tag Manager
+        ========================================== */
+
+        document.querySelectorAll('.referral-link')
+            .forEach(function (link) {
+
+                link.addEventListener('click', function () {
+
+                    window.dataLayer = window.dataLayer || [];
+
+                    const image = link.querySelector('img');
+
+                    const buttonName = image
+                        ? image.alt
+                        : link.textContent.trim();
+
+                    window.dataLayer.push({
+
+                        event: 'affiliate_click',
+
+                        affiliate_provider: 'hostinger',
+
+                        button_text: buttonName,
+
+                        destination_url: REFERRAL_URL
+
+                    });
+
+                });
+
+            });
+
+
+        /* =========================================
+           FAQ ACCORDION
+        ========================================== */
+
+        const faqItems =
+            document.querySelectorAll('.faq details');
+
+        faqItems.forEach(function (item) {
+
+            item.addEventListener('toggle', function () {
+
+                if (item.open) {
+
+                    faqItems.forEach(function (other) {
+
+                        if (other !== item) {
+
+                            other.open = false;
+
+                        }
+
+                    });
+
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
