@@ -2135,15 +2135,13 @@
         ========================================== */
 
         document.querySelectorAll('.referral-link')
-            .forEach(function (link) {
+    .forEach(function (link) {
 
-                link.href = REFERRAL_URL;
+        link.target = '_blank';
 
-                link.target = '_blank';
+        link.rel = 'sponsored noopener noreferrer';
 
-                link.rel = 'sponsored noopener noreferrer';
-
-            });
+    });
 
 
         /* =========================================
